@@ -389,5 +389,31 @@ window.EPISODES = [
     "thumb": "assets/ep/e30.jpg",
     "finale": true,
     "premiere": false
+  },
+  {
+    "number": 31,
+    "season": 4,
+    "night": 1,
+    "series_title": "The Last Loop",
+    "youtube_title": "I Drive the Night Bus. The Same Hitchhiker Flags Me Down at Every Stop | Paranormal Radio Horror",
+    "premise": "A night-bus driver lets a woman in a wet coat on at the first stop. At every stop after, she is in the shelter again, and the seat behind him is wet.",
+    "video_id": "K4jbTjBEZ5I",
+    "airs": "2027-01-15T19:00:00-08:00",
+    "thumb": "assets/ep/e31.jpg",
+    "finale": false,
+    "premiere": true
+  },
+  {
+    "number": 32,
+    "season": 4,
+    "night": 2,
+    "series_title": "Whose Four",
+    "youtube_title": "I Listen to a Numbers Station. Last Night It Read Out My Address | Paranormal Radio Horror",
+    "premise": "A rancher has logged the same numbers station for nine years. Last night her groups spelled out his road, then his house number, then 0400.",
+    "video_id": "_xJYA1jWxT4",
+    "airs": "2027-01-29T19:00:00-08:00",
+    "thumb": "assets/ep/e32.jpg",
+    "finale": false,
+    "premiere": false
   }
 ];
