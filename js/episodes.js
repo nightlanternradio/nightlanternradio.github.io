@@ -415,5 +415,18 @@ window.EPISODES = [
     "thumb": "assets/ep/e32.jpg",
     "finale": false,
     "premiere": false
+  },
+  {
+    "number": 34,
+    "season": 4,
+    "night": 4,
+    "series_title": "Nothing to Bring",
+    "youtube_title": "I Saw Mothman Hanging From a Goalpost | Paranormal Radio Horror",
+    "premise": "A groundskeeper finds a winged, man-sized figure hanging under the crossbar, and asks one thing: does he go back out for his equipment cart?",
+    "video_id": "zxM2FgugZhQ",
+    "airs": "2027-02-12T19:00:00-08:00",
+    "thumb": "assets/ep/e34.jpg",
+    "finale": false,
+    "premiere": false
   }
 ];
