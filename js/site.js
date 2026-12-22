@@ -130,8 +130,8 @@
   /* ---------- episode rows ---------- */
 
   function badgeFor(ep, aired) {
-    if (ep.premiere) return 'Season 2 premiere';
-    if (ep.finale && aired) return 'Season 1 finale';
+    if (ep.premiere) return 'Season ' + ep.season + ' premiere';
+    if (ep.finale && aired) return 'Season ' + ep.season + ' finale';
     return '';
   }
 
