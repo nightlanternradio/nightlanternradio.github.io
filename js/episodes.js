@@ -519,5 +519,18 @@ window.EPISODES = [
     "thumb": "assets/ep/e40.jpg",
     "finale": true,
     "premiere": false
+  },
+  {
+    "number": 41,
+    "season": 5,
+    "night": 1,
+    "series_title": "Tomorrow's Wreck Logged in a Haunted Lighthouse",
+    "youtube_title": "Tomorrow's Wreck Logged in a Haunted Lighthouse",
+    "premise": "An old lighthouse watch book writes in itself: a wreck, with tomorrow's date, and the number off the caretaker's own skiff.",
+    "video_id": "66ClC5I-ggg",
+    "airs": "2027-02-05T19:00:00-08:00",
+    "thumb": "assets/ep/e41.jpg",
+    "finale": false,
+    "premiere": true
   }
 ];
