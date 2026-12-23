@@ -398,7 +398,7 @@ window.EPISODES = [
     "youtube_title": "I Drive the Night Bus. The Same Hitchhiker Flags Me Down at Every Stop | Paranormal Radio Horror",
     "premise": "A night-bus driver lets a woman in a wet coat on at the first stop. At every stop after, she is in the shelter again, and the seat behind him is wet.",
     "video_id": "K4jbTjBEZ5I",
-    "airs": "2027-01-15T19:00:00-08:00",
+    "airs": "2027-01-01T19:00:00-08:00",
     "thumb": "assets/ep/e31.jpg",
     "finale": false,
     "premiere": true
@@ -411,7 +411,7 @@ window.EPISODES = [
     "youtube_title": "I Listen to a Numbers Station. Last Night It Read Out My Address | Paranormal Radio Horror",
     "premise": "A rancher has logged the same numbers station for nine years. Last night her groups spelled out his road, then his house number, then 0400.",
     "video_id": "_xJYA1jWxT4",
-    "airs": "2027-01-29T19:00:00-08:00",
+    "airs": "2027-01-05T19:00:00-08:00",
     "thumb": "assets/ep/e32.jpg",
     "finale": false,
     "premiere": false
@@ -424,7 +424,7 @@ window.EPISODES = [
     "youtube_title": "I Saw Mothman Hanging From a Goalpost | Paranormal Radio Horror",
     "premise": "A groundskeeper finds a winged, man-sized figure hanging under the crossbar, and asks one thing: does he go back out for his equipment cart?",
     "video_id": "zxM2FgugZhQ",
-    "airs": "2027-02-12T19:00:00-08:00",
+    "airs": "2027-01-12T19:00:00-08:00",
     "thumb": "assets/ep/e34.jpg",
     "finale": false,
     "premiere": false
