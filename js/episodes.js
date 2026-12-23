@@ -467,5 +467,18 @@ window.EPISODES = [
     "thumb": "assets/ep/e36.jpg",
     "finale": false,
     "premiere": false
+  },
+  {
+    "number": 38,
+    "season": 4,
+    "night": 8,
+    "series_title": "Dead Air on the Radio Said My Name",
+    "youtube_title": "Dead Air on the Radio Said My Name",
+    "premise": "In the middle of forty seconds of dead air on her recording, somebody says her name. It is her own voice.",
+    "video_id": "2osqpaVvyhw",
+    "airs": "2027-01-26T19:00:00-08:00",
+    "thumb": "assets/ep/e38.jpg",
+    "finale": false,
+    "premiere": false
   }
 ];
