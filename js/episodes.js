@@ -454,5 +454,18 @@ window.EPISODES = [
     "thumb": "assets/ep/e35.jpg",
     "finale": false,
     "premiere": false
+  },
+  {
+    "number": 36,
+    "season": 4,
+    "night": 6,
+    "series_title": "Missing Time: I Lost 3 Hours at a Rest Stop",
+    "youtube_title": "Missing Time: I Lost 3 Hours at a Rest Stop",
+    "premise": "A trucker puts down a hot coffee at ten past one, looks up, and it's ten past four. The coffee is still hot.",
+    "video_id": "JzbtnNjllSE",
+    "airs": "2027-01-19T19:00:00-08:00",
+    "thumb": "assets/ep/e36.jpg",
+    "finale": false,
+    "premiere": false
   }
 ];
