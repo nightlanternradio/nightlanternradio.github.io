@@ -506,5 +506,18 @@ window.EPISODES = [
     "thumb": "assets/ep/e39.jpg",
     "finale": false,
     "premiere": false
+  },
+  {
+    "number": 40,
+    "season": 4,
+    "night": 10,
+    "series_title": "A Mary Celeste Ghost Ship Answered Our Foghorn",
+    "youtube_title": "A Mary Celeste Ghost Ship Answered Our Foghorn",
+    "premise": "A tugboat finds an empty fishing boat in the fog with hot soup on the table. Then the empty boat answers its foghorn.",
+    "video_id": "t7di9c8h234",
+    "airs": "2027-02-02T19:00:00-08:00",
+    "thumb": "assets/ep/e40.jpg",
+    "finale": true,
+    "premiere": false
   }
 ];
