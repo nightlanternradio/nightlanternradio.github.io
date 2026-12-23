@@ -469,6 +469,19 @@ window.EPISODES = [
     "premiere": false
   },
   {
+    "number": 37,
+    "season": 4,
+    "night": 7,
+    "series_title": "Shadow People Stand in My Yard at 3 AM",
+    "youtube_title": "Shadow People Stand in My Yard at 3 AM",
+    "premise": "Six tall black shapes stand along a rancher's fence at 3 AM, and one of them is facing his window.",
+    "video_id": "2KxfMn9lUuY",
+    "airs": "2027-01-22T19:00:00-08:00",
+    "thumb": "assets/ep/e37.jpg",
+    "finale": false,
+    "premiere": false
+  },
+  {
     "number": 38,
     "season": 4,
     "night": 8,
