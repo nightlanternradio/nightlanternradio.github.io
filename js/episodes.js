@@ -532,5 +532,18 @@ window.EPISODES = [
     "thumb": "assets/ep/e41.jpg",
     "finale": false,
     "premiere": true
+  },
+  {
+    "number": 42,
+    "season": 5,
+    "night": 2,
+    "series_title": "The Poltergeist Voice Inside Our Heating Duct",
+    "youtube_title": "The Poltergeist Voice Inside Our Heating Duct",
+    "premise": "A voice in the heating duct says the name of whatever she's holding, and if she puts it down, it's gone.",
+    "video_id": "Jh_u8oFxO6g",
+    "airs": "2027-02-09T19:00:00-08:00",
+    "thumb": "assets/ep/e42.jpg",
+    "finale": false,
+    "premiere": false
   }
 ];
