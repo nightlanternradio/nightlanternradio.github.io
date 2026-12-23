@@ -493,5 +493,18 @@ window.EPISODES = [
     "thumb": "assets/ep/e38.jpg",
     "finale": false,
     "premiere": false
+  },
+  {
+    "number": 39,
+    "season": 4,
+    "night": 9,
+    "series_title": "The Time Slip Inside Our Locked Spring Greenhouse",
+    "youtube_title": "The Time Slip Inside Our Locked Spring Greenhouse",
+    "premise": "It's dark and nine degrees outside, and the sun is shining in a locked greenhouse room where it's still April.",
+    "video_id": "glaiCx_uWuY",
+    "airs": "2027-01-29T19:00:00-08:00",
+    "thumb": "assets/ep/e39.jpg",
+    "finale": false,
+    "premiere": false
   }
 ];
