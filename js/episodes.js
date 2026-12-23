@@ -417,6 +417,19 @@ window.EPISODES = [
     "premiere": false
   },
   {
+    "number": 33,
+    "season": 4,
+    "night": 3,
+    "series_title": "Half a Rose and Half a Rose",
+    "youtube_title": "I Saw the Hat Man Watching My Empty Bed",
+    "premise": "A presser sits in her dark hall and sees a man in a hat at the foot of her empty bed. He is facing the pillow.",
+    "video_id": "e1CkmQh0GG4",
+    "airs": "2027-01-08T19:00:00-08:00",
+    "thumb": "assets/ep/e33.jpg",
+    "finale": false,
+    "premiere": false
+  },
+  {
     "number": 34,
     "season": 4,
     "night": 4,
