@@ -441,5 +441,18 @@ window.EPISODES = [
     "thumb": "assets/ep/e34.jpg",
     "finale": false,
     "premiere": false
+  },
+  {
+    "number": 35,
+    "season": 4,
+    "night": 5,
+    "series_title": "Two Black-Eyed Kids Asked to Come In",
+    "youtube_title": "Two Black-Eyed Kids Asked to Come In",
+    "premise": "Black-eyed kids on the porch of an all-night store, asking to come in and use the phone.",
+    "video_id": "kaPzSixDLn0",
+    "airs": "2027-01-15T19:00:00-08:00",
+    "thumb": "assets/ep/e35.jpg",
+    "finale": false,
+    "premiere": false
   }
 ];
