@@ -545,5 +545,18 @@ window.EPISODES = [
     "thumb": "assets/ep/e42.jpg",
     "finale": false,
     "premiere": false
+  },
+  {
+    "number": 43,
+    "season": 5,
+    "night": 3,
+    "series_title": "My Wife Came Home Twice in a Glitch in the Matrix",
+    "youtube_title": "My Wife Came Home Twice in a Glitch in the Matrix",
+    "premise": "His wife comes home, hangs up her wet coat and goes up to shower. Ten minutes later she unlocks the front door again.",
+    "video_id": "TRJX_4nBndg",
+    "airs": "2027-02-12T19:00:00-08:00",
+    "thumb": "assets/ep/e43.jpg",
+    "finale": false,
+    "premiere": false
   }
 ];
